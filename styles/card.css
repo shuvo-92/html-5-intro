@@ -1,0 +1,70 @@
+body {
+    max-width: 1170px;
+    /* background-color: bisque; */
+    margin: 0 auto;
+}
+
+.card-section {
+    text-align: center;
+    border: 1px solid transparent;
+}
+
+.card-container {
+    /* background-color: red; */
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 300px;
+    border: 2px solid rgba(243, 225, 223, 0.676);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 2px 2px 4px rgba(192, 122, 122, 0.559);
+    text-align: left;
+}
+
+.card h3 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgb(31, 59, 9);
+    font-size: 1.3em;
+    font-weight: 700;
+}
+
+.card:hover {
+    background-color: rgb(255, 252, 246);
+
+
+}
+
+.card img {
+    width: 100%;
+    aspect-ratio: 5/4;
+    /* calc er hisab holO ekhaen 1:1 er ratio lagbe */
+    object-fit: cover;
+    object-position: 0% 0%;
+    /* ekhane 0% mane holo horai zontal
+    porer ta holo verrtical 🤣  */
+    border-radius: 10px;
+    /* ekahne object fit use korechi karon choibi jate chipakay na jay sejonno */
+}
+
+.card-btn {
+    padding: 6px 17px;
+    border-radius: 6px;
+    background-color: burlywood;
+    cursor: pointer;
+    color: #fff;
+    border: 1px solid rgb(246, 229, 229);
+    font-size: 13px;
+    box-shadow: 0px 10px 20px rgba(79, 70, 229, 0.25);
+    text-transform: uppercase;
+    font-weight: 300;
+}
+
+.card-btn:hover {
+    background-color: #4F46e5;
+    transform: translateY(-1px);
+    box-shadow: 0px 14px 28px rgba(79, 70, 229, 0.35);
+}
